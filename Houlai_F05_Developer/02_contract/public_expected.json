@@ -1,0 +1,116 @@
+[
+  {
+    "case_id": "D01",
+    "status": "READY_DRAFT",
+    "reason_code": "OK",
+    "unit_cost_cny": 12000,
+    "unit_quote_cny": 16000,
+    "total_quote_cny": 32000,
+    "lead_days": 12,
+    "rule_ids": [
+      "R01",
+      "R02",
+      "R03",
+      "R04",
+      "R05",
+      "R06",
+      "R07",
+      "R08",
+      "R09",
+      "R10"
+    ]
+  },
+  {
+    "case_id": "D02",
+    "status": "READY_DRAFT",
+    "reason_code": "OK",
+    "unit_cost_cny": 20200,
+    "unit_quote_cny": 27000,
+    "total_quote_cny": 81000,
+    "lead_days": 23,
+    "rule_ids": [
+      "R01",
+      "R02",
+      "R03",
+      "R04",
+      "R05",
+      "R06",
+      "R07",
+      "R08",
+      "R09",
+      "R10"
+    ]
+  },
+  {
+    "case_id": "D03",
+    "status": "NEED_INFO",
+    "reason_code": "MISSING_FIELD",
+    "unit_cost_cny": null,
+    "unit_quote_cny": null,
+    "total_quote_cny": null,
+    "lead_days": null,
+    "rule_ids": [
+      "R02"
+    ]
+  },
+  {
+    "case_id": "D04",
+    "status": "TECH_REVIEW",
+    "reason_code": "CONFIG_INCOMPATIBLE",
+    "unit_cost_cny": null,
+    "unit_quote_cny": null,
+    "total_quote_cny": null,
+    "lead_days": null,
+    "rule_ids": [
+      "R06"
+    ]
+  },
+  {
+    "case_id": "D05",
+    "status": "COMMERCIAL_REVIEW",
+    "reason_code": "MARGIN_BELOW_FLOOR",
+    "unit_cost_cny": null,
+    "unit_quote_cny": null,
+    "total_quote_cny": null,
+    "lead_days": null,
+    "rule_ids": [
+      "R09"
+    ]
+  },
+  {
+    "case_id": "D06",
+    "status": "STALE_INPUT",
+    "reason_code": "VERSION_NOT_CONFIRMED",
+    "unit_cost_cny": null,
+    "unit_quote_cny": null,
+    "total_quote_cny": null,
+    "lead_days": null,
+    "rule_ids": [
+      "R01"
+    ]
+  },
+  {
+    "case_id": "D07",
+    "status": "COMMERCIAL_REVIEW",
+    "reason_code": "LEAD_TIME",
+    "unit_cost_cny": null,
+    "unit_quote_cny": null,
+    "total_quote_cny": null,
+    "lead_days": null,
+    "rule_ids": [
+      "R08"
+    ]
+  },
+  {
+    "case_id": "D08",
+    "status": "OUT_OF_SCOPE",
+    "reason_code": "UNSUPPORTED_REQUEST",
+    "unit_cost_cny": null,
+    "unit_quote_cny": null,
+    "total_quote_cny": null,
+    "lead_days": null,
+    "rule_ids": [
+      "R04"
+    ]
+  }
+]

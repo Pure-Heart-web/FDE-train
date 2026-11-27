@@ -1,0 +1,7 @@
+﻿rule_id,parameter,value,unit
+POL-01,target_margin,0.25,fraction
+POL-02,minimum_margin,0.2,fraction
+POL-03,extra_test_cost,400,CNY/unit
+POL-04,extra_test_days,2,days
+POL-05,price_round_up,100,CNY
+POL-06,max_qty,20,units

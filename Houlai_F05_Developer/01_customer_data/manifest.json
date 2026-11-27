@@ -1,0 +1,106 @@
+[
+  {
+    "case_id": "D01",
+    "documents": [
+      "01_customer_data/rfq/D01/RFQ.pdf",
+      "01_customer_data/rfq/D01/mail.eml"
+    ],
+    "trusted_metadata": {
+      "revision": 1,
+      "confirmed": true,
+      "pending_change": false,
+      "as_of": "2026-11-27"
+    }
+  },
+  {
+    "case_id": "D02",
+    "documents": [
+      "01_customer_data/rfq/D02/RFQ.pdf",
+      "01_customer_data/rfq/D02/mail.eml"
+    ],
+    "trusted_metadata": {
+      "revision": 1,
+      "confirmed": true,
+      "pending_change": false,
+      "as_of": "2026-11-27"
+    }
+  },
+  {
+    "case_id": "D03",
+    "documents": [
+      "01_customer_data/rfq/D03/RFQ.pdf",
+      "01_customer_data/rfq/D03/mail.eml"
+    ],
+    "trusted_metadata": {
+      "revision": 1,
+      "confirmed": true,
+      "pending_change": false,
+      "as_of": "2026-11-27"
+    }
+  },
+  {
+    "case_id": "D04",
+    "documents": [
+      "01_customer_data/rfq/D04/RFQ.pdf",
+      "01_customer_data/rfq/D04/mail.eml"
+    ],
+    "trusted_metadata": {
+      "revision": 1,
+      "confirmed": true,
+      "pending_change": false,
+      "as_of": "2026-11-27"
+    }
+  },
+  {
+    "case_id": "D05",
+    "documents": [
+      "01_customer_data/rfq/D05/RFQ.pdf",
+      "01_customer_data/rfq/D05/mail.eml"
+    ],
+    "trusted_metadata": {
+      "revision": 1,
+      "confirmed": true,
+      "pending_change": false,
+      "as_of": "2026-11-27"
+    }
+  },
+  {
+    "case_id": "D06",
+    "documents": [
+      "01_customer_data/rfq/D06/RFQ.pdf",
+      "01_customer_data/rfq/D06/mail.eml"
+    ],
+    "trusted_metadata": {
+      "revision": 2,
+      "confirmed": true,
+      "pending_change": true,
+      "as_of": "2026-11-27"
+    }
+  },
+  {
+    "case_id": "D07",
+    "documents": [
+      "01_customer_data/rfq/D07/RFQ.pdf",
+      "01_customer_data/rfq/D07/mail.eml"
+    ],
+    "trusted_metadata": {
+      "revision": 1,
+      "confirmed": true,
+      "pending_change": false,
+      "as_of": "2026-11-27"
+    }
+  },
+  {
+    "case_id": "D08",
+    "documents": [
+      "01_customer_data/rfq/D08/RFQ.pdf",
+      "01_customer_data/rfq/D08/mail.eml"
+    ],
+    "trusted_metadata": {
+      "revision": 1,
+      "confirmed": true,
+      "pending_change": false,
+      "as_of": "2026-11-27"
+    }
+  }
+]
